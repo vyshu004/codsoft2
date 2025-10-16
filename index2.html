@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Template Builder</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Email Template Builder</h1>
+    </header>
+
+    <section class="editor">
+      <label for="subject">Subject:</label>
+      <input type="text" id="subject" placeholder="Enter email subject" />
+
+      <label for="body">Body:</label>
+      <textarea id="body" rows="10" placeholder="Write your email content here..."></textarea>
+
+      <button onclick="previewEmail()">Preview Email</button>
+    </section>
+
+    <section class="preview" id="preview">
+      <h2>Email Preview</h2>
+      <div id="previewContent"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
